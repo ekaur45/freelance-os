@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.frame{background:var(--paper)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.45}
+.bar{position:absolute;left:0;top:0;width:100%;height:14px;background:var(--teal)}
+.content{position:absolute;left:84px;top:78px;right:84px}
+.eyebrow{font-size:26px;font-weight:700;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}
+h1{margin-top:20px;font-size:100px;line-height:1.02;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+h1 span{color:var(--teal)}
+.flow{position:absolute;left:84px;right:84px;bottom:104px;display:flex;align-items:center;gap:0}
+.node{flex:1;height:160px;border-radius:20px;background:var(--white);border:3px solid var(--navy);display:flex;flex-direction:column;justify-content:center;padding:0 26px;box-shadow:0 10px 0 rgba(11,31,58,.08)}
+.node b{font-size:38px;font-weight:800;color:var(--navy);white-space:nowrap}
+.node small{margin-top:8px;font-size:22px;color:var(--muted);font-weight:600}
+.node.mid{background:var(--navy);border-color:var(--navy)}
+.node.mid b{color:#fff}.node.mid small{color:#9fe7dc}
+.arrow{width:78px;display:flex;justify-content:center}
+.arrow svg{width:56px;height:40px}
+.foot{position:absolute;left:84px;bottom:36px;font-size:22px;color:var(--muted);font-weight:600}
+</style></head>
+<body><div class="frame">
+<div class="grid"></div><div class="bar"></div>
+<div class="content">
+  <div class="eyebrow">Epic · Cerner · athenahealth</div>
+  <h1>SMART on FHIR apps<br><span>&amp; EHR integration</span></h1>
+</div>
+<div class="flow">
+  <div class="node"><b>EHR</b><small>Epic · Cerner · athena</small></div>
+  <div class="arrow"><svg viewBox="0 0 56 40"><path d="M2 20h44M34 6l16 14-16 14" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="node mid"><b>SMART launch</b><small class="mono">OAuth2 · FHIR R4</small></div>
+  <div class="arrow"><svg viewBox="0 0 56 40"><path d="M2 20h44M34 6l16 14-16 14" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="node"><b>Your app</b><small>patient data, in context</small></div>
+</div>
+<div class="foot">EHR launch &amp; standalone · encrypted tokens · audit logging</div>
+</div></body></html>

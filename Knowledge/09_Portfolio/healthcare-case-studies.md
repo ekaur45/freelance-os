@@ -92,6 +92,7 @@ Underlying all four portals: HIPAA authorization workflows, identity verificatio
 ### Architecture
 - Laravel application with role-scoped controllers per stakeholder type (patient, provider, representative, requester) plus a "contracted client" layer reflecting the MSO model — the platform manages records requests on behalf of multiple contracted healthcare organizations, not just one
 - Dedicated verification pipeline: identity verification, MFA/OTP, HIPAA authorization, and representative verification as distinct steps rather than a single generic "auth" flow — necessary given how differently HIPAA treats a patient acting for themselves versus a representative acting for them
+- Provider NPI verification against the CMS NPPES registry during provider onboarding, confirming a provider's NPI, taxonomy/specialty code, and NPI type (individual vs. organization) before they're activated on the platform
 - Stripe integration for billing/payments alongside the compliance workflow
 - Notification and email-verification systems to keep every party informed as a request moves through review, authorization, and delivery
 
@@ -113,7 +114,7 @@ Per AchieveMSO's own published figures, the platform now serves 500+ healthcare 
 Building a multi-role compliance platform from scratch means the identity and authorization model has to be right before anything else is built on top of it — patient, provider, and representative each need a genuinely different verification path (not a shared login with role flags), since HIPAA's rules on who can authorize release of what data don't map cleanly onto a single generic permissions system.
 
 ### Proposal Usage
-- Keywords: HIPAA compliance, medical records request platform, healthcare data management, MSO software, identity verification, MFA, Stripe billing integration, role-based access control, patient portal, provider portal
+- Keywords: HIPAA compliance, medical records request platform, healthcare data management, MSO software, identity verification, MFA, Stripe billing integration, role-based access control, patient portal, provider portal, NPPES, NPI verification, provider data validation
 - Related services: Healthcare Software Development, Full Stack Development, Backend Development, Database Design
 - Related industries: Healthcare, Health IT, Medical Records/Compliance, MSO (Management Service Organizations)
 

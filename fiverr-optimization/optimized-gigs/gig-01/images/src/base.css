@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap');
+:root{
+  --navy:#0b1f3a; --ink:#13233f; --muted:#51607a; --teal:#0f766e; --teal-2:#14b8a6;
+  --paper:#f5f7fb; --line:#d6dde8; --white:#ffffff; --amber:#f59e0b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:769px;overflow:hidden}
+body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.frame{width:1280px;height:769px;position:relative;overflow:hidden}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}

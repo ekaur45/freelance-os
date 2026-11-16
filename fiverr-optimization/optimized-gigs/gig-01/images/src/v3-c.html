@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="v3.css">
+<style>
+.head{position:absolute;left:72px;top:96px;right:72px}
+h1{font-size:64px;margin-top:20px;letter-spacing:-.03em}
+h1 span{color:var(--teal)}
+.code{position:absolute;left:72px;top:290px;width:600px;height:380px;border-radius:18px;background:#0b1220;border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden}
+.code .bar{height:40px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#111a2e;border-bottom:1px solid rgba(255,255,255,.06)}
+.code .bar b{width:11px;height:11px;border-radius:50%;display:block}
+.code .bar span{margin-left:10px;color:#7b8aa1;font-size:14px}
+pre{font-family:'JetBrains Mono',monospace;font-size:20px;line-height:1.6;color:#cbd5e1;padding:18px 22px}
+.k{color:#7dd3fc}.s{color:#86efac}.n{color:#fcd34d}.m{color:#f0abfc}.c{color:#64748b}
+.arrow{position:absolute;left:690px;top:470px}
+.card{position:absolute;right:72px;top:330px;width:430px;border-radius:18px;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:24px}
+.card .hd{display:flex;gap:14px;align-items:center}
+.card .av{width:56px;height:56px;border-radius:50%;background:#0ea5e9;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:20px}
+.card .pn{font-size:24px;font-weight:800;color:var(--ink)}
+.card .pm{font-size:14px;color:var(--muted);margin-top:3px}
+.card .row{font-size:16px}
+.card .list{margin-top:16px}
+.okline{margin-top:16px;font-size:15px;font-weight:700;color:#047857;display:flex;gap:8px;align-items:center}
+</style></head><body><div class="frame">
+<div class="head">
+  <span class="pill"><i></i>FHIR R4 API integration</span>
+  <h1>Real patient data, <span>synced reliably</span></h1>
+</div>
+<div class="code">
+  <div class="bar"><b style="background:#f87171"></b><b style="background:#fbbf24"></b><b style="background:#34d399"></b><span class="mono">fhir-client.ts</span></div>
+<pre><span class="m">GET</span> <span class="k">/fhir/R4/Patient/</span><span class="n">004817</span>
+<span class="c">Authorization: Bearer ••••••••</span>
+<span class="s">200 OK</span>
+{
+  <span class="k">"resourceType"</span>: <span class="s">"Patient"</span>,
+  <span class="k">"name"</span>: [{ <span class="k">"family"</span>: <span class="s">"Lee"</span>,
+             <span class="k">"given"</span>: [<span class="s">"Jordan"</span>] }],
+  <span class="k">"birthDate"</span>: <span class="s">"1973-04-18"</span>
+}</pre>
+</div>
+<svg class="arrow" width="72" height="44" viewBox="0 0 72 44"><path d="M4 22h56M46 8l16 14-16 14" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="card">
+  <div class="hd"><div class="av">JL</div><div><div class="pn">Jordan Lee</div><div class="pm">MRN 004817 · imported from EHR</div></div></div>
+  <div class="list">
+    <div class="row">Encounters<span class="tag">3 synced</span></div>
+    <div class="row">Observations<span class="tag">12 synced</span></div>
+    <div class="row">Medications<span class="tag">2 synced</span></div>
+  </div>
+  <div class="okline">● Deduplicated · audit logged</div>
+</div>
+</div></body></html>

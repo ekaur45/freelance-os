@@ -1,7 +1,5 @@
 # Hourly Rates
 
-> **[TODO: Fill in actual rates below. This file currently contains structure and placeholders only — do not quote clients from this file until real numbers are added.]**
-
 ## Purpose
 
 Consistent hourly rates avoid ad hoc pricing decisions and make it easy to adjust confidently across marketplaces and direct clients.
@@ -10,12 +8,16 @@ Consistent hourly rates avoid ad hoc pricing decisions and make it easy to adjus
 
 # Base Rates
 
+Overall working band: **$15–$50/hr**, set per job based on domain complexity, engagement type, and client budget signals (see Rate Variation Factors below).
+
 | Engagement Type | Rate (USD/hr) |
 |---|---|
-| Standard project work | [$ TODO] |
-| Rush / expedited timeline | [$ TODO] |
-| Ongoing maintenance / retainer | [$ TODO] |
-| Consulting / advisory | [$ TODO] |
+| Simple data processing / one-off scripts / low-complexity tasks | $15–$25 |
+| Standard project work (typical full-stack/backend development) | $25–$35 |
+| Specialized domain work (healthcare HL7/FHIR, AI integration) | $35–$50 |
+| Rush / expedited timeline | Top of the applicable band above, or +20% |
+| Ongoing maintenance / retainer | Same band as the underlying work, modest discount for committed hours |
+| Consulting / advisory | $40–$50 |
 
 ---
 

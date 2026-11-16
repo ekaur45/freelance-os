@@ -13,3 +13,7 @@ Upwork rewards relevance, specialized positioning, strong profiles, fast respons
 - Mention relevant architecture and previous experience.
 - Ask focused discovery questions.
 - Avoid generic introductions.
+
+## Keyword Strategy
+
+See `upwork-keyword-strategy.md` for the tiered keyword list (backed by real case studies), talent-search ranking findings, and the profile optimization log.

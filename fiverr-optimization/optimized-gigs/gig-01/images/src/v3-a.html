@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="v3.css">
+<style>
+.left{position:absolute;left:72px;top:118px;width:560px}
+h1{font-size:104px;margin-top:26px}
+.sub{font-size:36px;margin-top:18px;line-height:1.2}
+.sub b{color:#fff}
+.checks{margin-top:40px}.checks li{font-size:30px}
+.stage{position:absolute;right:-24px;top:118px;perspective:1600px}
+.win{position:relative;width:620px;transform:rotateY(-13deg) rotateX(3deg);transform-origin:left center}
+</style></head><body><div class="frame">
+<div class="left">
+  <span class="pill"><i></i>Healthcare integration</span>
+  <h1>SMART on FHIR apps</h1>
+  <div class="sub">for <b>Epic</b>, <b>Cerner</b> &amp; <b>athenahealth</b></div>
+  <ul class="checks">
+    <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#fbbf24"/><path d="M9 15.5l4 4 8-9" fill="none" stroke="#05292a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>EHR launch &amp; standalone</li>
+  </ul>
+</div>
+<div class="stage"><div class="win">
+  <div class="chrome"><b style="background:#f87171"></b><b style="background:#fbbf24"></b><b style="background:#34d399"></b><div class="url">clinic-app.io/launch?iss=fhir.ehr…</div></div>
+  <div class="app">
+    <div class="topbar"><div class="brand"><span></span>CareView</div><div class="ok">Launched from EHR</div></div>
+    <div class="patient"><div class="av">JL</div><div><div class="pn">Jordan Lee</div><div class="pm">52 y · Female · MRN 004817 · Encounter #E-2291</div></div></div>
+    <div class="tabs"><span class="on">Summary</span><span>Vitals</span><span>Medications</span><span>Care plan</span></div>
+    <div class="vitals">
+      <div class="v"><small>Blood pressure</small><div>128/82<em>mmHg</em></div></div>
+      <div class="v"><small>Heart rate</small><div>72<em>bpm</em></div></div>
+      <div class="v"><small>HbA1c</small><div>6.9<em>%</em></div></div>
+    </div>
+    <div class="list">
+      <div class="row">Metformin 500 mg · twice daily<span class="tag">MedicationRequest</span></div>
+      <div class="row">Lisinopril 10 mg · once daily<span class="tag">MedicationRequest</span></div>
+      <div class="row">Follow-up visit · 12 Nov<span class="tag">Encounter</span></div>
+    </div>
+  </div>
+</div></div>
+<div class="float" style="left:600px;top:596px">
+  <div class="ic" style="background:#d1fae5"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#10b981"/><path d="M8 12l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div><b>OAuth2 token · encrypted</b><small>No PHI in logs · audit trail on</small></div>
+</div>
+</div></body></html>

@@ -16,6 +16,27 @@ The proposal should build confidence, not simply list technologies or experience
 
 ---
 
+# Before Applying (Mandatory Gate)
+
+Before submitting any proposal, complete this checklist in full. Do not skip steps based on what a feed/listing card shows — feed-level data (e.g. proposal count buckets) can be stale. Always verify against the full job details view.
+
+- [ ] Open full job details
+- [ ] Verify proposal count
+- [ ] Verify job age
+- [ ] Verify budget
+- [ ] Verify payment verification
+- [ ] Verify client history
+- [ ] Verify required skills
+- [ ] Verify job description
+- [ ] Verify whether this job was already analyzed
+- [ ] Recalculate final match score
+- [ ] Confirm no hard exclusion rule is violated
+- [ ] Only then submit proposal
+
+If any step cannot be confirmed, do not submit — resolve it first or skip the job.
+
+---
+
 # Core Principles
 
 Every proposal should be:
