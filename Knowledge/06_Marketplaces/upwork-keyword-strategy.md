@@ -86,6 +86,23 @@ Re-ran the same search. Profile still on **page 1, now #8 of 10** (was #7 pre-ed
 - **Title changed:** `Healthcare SaaS Developer | HL7/FHIR, EHR/EMR, HIPAA & AI Integration` → `Healthcare & SaaS Developer | HL7/FHIR, HIPAA, APIs & AI Integration`
 - Dropped `EHR/EMR` (still covered by skill tags and overview) to fit `APIs` in under the 70-char limit while restructuring the lead to "Healthcare & SaaS" instead of "Healthcare SaaS", per the corrected understanding above.
 
+### 2026-12-09 — Repositioning applied (title + overview live)
+- **Live title on 2026-12-09:** `Healthcare Engineer | HL7 - FHIR - Mirth Connect - PACS - HIE - CCDA`. The title had been changed again since the 2026-08-12 entry.
+- **New title, chosen by Waqas:** `Full-Stack Developer | HL7/FHIR & API Integration | Node.js .NET React` (70/70 chars). **Applied 2026-12-09 and checked in the public view.**
+- **Why:**
+  - 423 proposals produced about 1 interview.
+  - The profile told mixed stories: healthcare title, logistics portfolio, WordPress work history.
+  - Live job counts show that "full stack" (3,007) and "API integration" (1,608) are far larger than FHIR (32) or HL7 (25).
+  - Healthcare is kept as the differentiator.
+- **Overview:** rewritten to 3,955 chars from the 53-profile competitor analysis, and applied the same day. Live text and the old-version backup are in `Upwork/Profile.md`.
+- See `Knowledge/12_Research/Notes/upwork-funnel-market-positioning-research-2026-12-09.md` and `upwork-competitor-profile-analysis-2026-12-09.md`.
+
+### 2026-12-09 — Skill tags updated (applied and checked in the public view)
+- **Removed:** Software Architecture, AI Implementation, Electronic Medical Record
+- **Added:** Full-Stack Development, API Integration, Angular
+- **Why:** the new title's main keywords (Full-Stack, API Integration) were missing from the skill tags, and almost all 53 competitors list them first. Electronic Health Record still covers EMR searches. ChatGPT API Integration stays as the AI signal.
+- **Current tags (20/20):** Health Level 7, HIPAA, Epic Systems Medical Software, ASP.NET Core, Electronic Health Record, Node.js, NestJS, React, RESTful API, SaaS, Stripe, Microsoft Azure, PostgreSQL, TypeScript, ChatGPT API Integration, Next.js, FHIR, Full-Stack Development, API Integration, Angular.
+
 ## Per-Keyword Ranking Audit (2026-08-13)
 
 Checked all 20 Tier 1 + Tier 2 keywords individually as standalone talent-search queries (not the compound phrase), page 1 (top 10) for all, plus pages 2-3 for the three most central terms (HL7 integration, FHIR, HIPAA). Method: `find` tool per page, matched against the exact profile ID `~01a2a1f1fe721b02c1` to rule out name collisions (a different freelancer, "Muhammad Waqas A.", shows up for "Fleet management" — not this profile).
